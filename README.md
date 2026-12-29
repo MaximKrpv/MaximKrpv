@@ -1,13 +1,7 @@
 <h2 align="center">Привет! Меня зовут Максим!</h2>
 
 <div align="center">
-  <a href="mailto:maksimkarpov160@gmail.com" target="_blank">
-   <img src="https://img.shields.io/badge/-Gmail-c14438?style=flat&logo=Gmail&logoColor=white&link=mailto:maksimkarpov160@gmail.com" height="25"  />
-  </a>
-  <a href="https://t.me/mxmkrpv" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=&color=2CA5E0&logoColor=white&labelColor=&style=for-the-badge" height="20" alt="telegram logo"  />
-  </a>
-</div>
+<a href="mailto:maksimkarpov160@gmail.com" target="_blank"><img src="https://img.shields.io/badge/-Gmail-c14438?style=flat&logo=Gmail&logoColor=white&link=mailto:maksimkarpov160@gmail.com" height="20"/></a><a href="https://t.me/mxmkrpv" target="_blank"><img src="https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=&color=2CA5E0&logoColor=white&labelColor=&style=for-the-badge" height="20" alt="telegram logo"  /></a></div>
 
  ### ✏️ Обо мне
 
